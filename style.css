@@ -100,3 +100,65 @@ h1 {
     color: #271919;
     border-left: 3px solid #9c6464
 }
+
+.button {
+    text-decoration: none;
+    display: inline-block;
+    padding: .65rem 1rem;
+    color: #f2e5e5;
+    border: 1px solid #8d7878;
+    border-radius: 10px;
+    margin-top: 3rem;
+}
+
+.button:hover {
+    background: #662b2b;
+}
+
+.button:focus-visible {
+    outline: 2px solid #f2e8e5;
+    outline-offset: 4px;
+}
+
+.watchlist {
+    padding: clamp( 2.5rem, 7vm, 6rem )  0;
+    background: #160e0e;
+    border-top: 1px solid #392a2a;
+}
+
+h2 {
+    margin: 0;
+    font-size: clamp(1.5rem, 3vm, 2.25rem);
+    line-height: 1.2;
+}
+
+.movie-number {
+    display: block;
+    margin-bottom: 1rem;
+    color: #c2a7a7;
+    font-weight: bold;
+}
+
+.movie-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 2rem 1.5rem;
+    margin-top: 1rem;
+}
+
+.movie img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    object-fit: contain;
+    background: #0c0909;
+    border: 2px solid #4d3636;
+    transition: border-color .2s;
+}
+
+.movie h3 {
+    font-size: 1.2rem;
+    line-height: 1.2;
+    margin: .75rem 0 .25rem;
+}
+
